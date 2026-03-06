@@ -1,0 +1,14 @@
+PUBLIC_HTML = ""
+
+PUBLIC_HTML_PRODUCTION = "/"
+
+#VUE_APP_RUTA_API = "http://192.168.21.243:4000/api/gestionhumana"
+
+VUE_APP_URL_PUBLIC = "http://192.168.21.243:4000/public/"
+VUE_APP_RUTA_API_PRODUCTION = "http://192.168.21.243:4000/api/gestionhumana"
+VUE_APP_RUTA_API_PRODUCTION_V1 = "http://192.168.21.243:4000/api/v1/gestionhumana"
+
+
+VUE_APP_URL_PUBLIC_DEVELOPMENT = "http://localhost:4001/public/"
+VUE_APP_RUTA_API_DEVELOPMENT = "http://localhost:4001/api/gestionhumana"
+VUE_APP_RUTA_API_DEVELOPMENT_V1 = "http://localhost:4001/api/v1/gestionhumana"

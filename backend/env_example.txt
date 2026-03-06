@@ -1,0 +1,28 @@
+# Configuración de la base de datos
+PORT = 4001 #PUERTO
+NODE_ENV =  "development",
+DB_ENGINE="mssql"
+DB_SERVER="192.168.21.243" #HOST_Localhost
+DB_NAME="GESTION_HUMANA_DEV" #NOMBRE_DE_BASES_DATOS_A_USAR
+DB_USER="sa" #NOMBRE_DEL_USUARIO_DE_BASES_DE_DATOS
+DB_PASSWORD="clave_aqui" #PASSWORD_DE_BASES_DE_DATOS
+JET_SECRET ="123456*2024"
+
+#Configuración de src/ecosystem.config.js
+
+module.exports = {
+  apps : [{
+    name   : "GESTIONHUMANA",
+    script : "./index.js",
+    max_memory_restart: '5000M',
+    env_production: {
+       NODE_ENV: "production",
+       PORT: 4000,
+       DB_ENGINE:"mssql",
+       DB_SERVER:"192.168.21.243",
+       DB_NAME:"Nombre_aqui",
+       DB_USER:"sa",
+       DB_PASSWORD:"Clave_aqui"
+    }
+  }]
+}
